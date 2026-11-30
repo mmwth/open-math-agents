@@ -1,0 +1,27 @@
+{
+  "polygonal_terms_checked": 399,
+  "positive_heptagonal_indices_scanned_directly": 5000,
+  "positions_found_by_value": [
+    1,
+    2,
+    3,
+    6,
+    11,
+    22,
+    43,
+    86,
+    171,
+    342
+  ],
+  "value_at_position_22": "7920925210002355553769418462094205900160524287174515",
+  "exact_fibonacci_factorization_checked_n": [
+    2,
+    16
+  ],
+  "valuation_checked_n": [
+    2,
+    1000000
+  ],
+  "maximum_power_of_five_observed": 9,
+  "oeis_bfile_sha256": "1b6dd3f594141b5174002491e57b4715245c49f7a17fc7fcb3a971c8641d7450"
+}

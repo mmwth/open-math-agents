@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying research note when referring to these formulas."
+type: software
+title: "Where McGarvey’s sequence occurs among the heptagonal triangular numbers"
+authors:
+  - family-names: "ter Haar"
+    given-names: "Wesley"
+    website: "https://github.com/mmwth"
+date-released: 2026-11-29
+url: "https://github.com/mmwth/open-math-agents/tree/a001566-mcgarvey-ranks/research/a001566-ranks"
+preferred-citation:
+  type: report
+  title: "Where McGarvey’s sequence occurs among the heptagonal triangular numbers"
+  authors:
+    - family-names: "ter Haar"
+      given-names: "Wesley"
+  year: 2026
+  month: 11
+  url: "https://github.com/mmwth/open-math-agents/tree/a001566-mcgarvey-ranks/research/a001566-ranks"
