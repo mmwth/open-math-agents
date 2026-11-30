@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this research note when referencing this computation or audit."
+title: "Twenty disks in an equilateral triangle and an audit of the 27-disk case"
+type: software
+authors:
+  - family-names: "ter Haar"
+    given-names: "Wesley"
+    website: "https://github.com/mmwth"
+date-released: 2026-11-29
+url: "https://github.com/mmwth/open-math-agents/tree/erdos-oler-review-wesley-ter-haar/research/erdos-oler-ter-haar"
+abstract: "An AI-assisted computational proof candidate for the 20-disk case of the Erdős–Oler conjecture and a replication and independent geometric audit of volcase's 27-disk computation. Research direction and submission by Wesley ter Haar. OpenAI Codex assisted with the mathematical analysis, code, computations, checks and drafting. Charles Payan announced the extension to 20 disks in 1997."
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "ter Haar"
+      given-names: "Wesley"
+  title: "Twenty disks in an equilateral triangle and an audit of the 27-disk case"
+  year: 2026
+  month: 11
+  url: "https://github.com/mmwth/open-math-agents/blob/erdos-oler-review-wesley-ter-haar/research/erdos-oler-ter-haar/Research-note.pdf"
